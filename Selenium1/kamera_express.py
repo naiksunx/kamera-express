@@ -9,7 +9,7 @@ driver.maximize_window()
 time.sleep(5)
 # login
 driver.find_element(By.XPATH,'//button[@class="is--regular"]').click()
-time.sleep(5)
+time.sleep(6)
 ct =driver.find_element(By.XPATH,'(//div[@class="login-button"])[2]')
 a = ActionChains(driver)
 a.move_to_element(ct).perform()
